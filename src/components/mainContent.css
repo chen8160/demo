@@ -1,0 +1,10 @@
+.main-content {
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.highlight {
+    background-color: #a98515;
+    padding: 0 2px;
+    border-radius: 2px;
+}

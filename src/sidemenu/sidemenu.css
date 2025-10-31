@@ -1,0 +1,22 @@
+.sidemenu {
+    width: 250px;
+    background-color: #3e3939;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    flex-shrink: 0;
+}
+
+.sidemenu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidemenu li {
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.sidemenu li.selected {
+    background-color: #575151;
+    border-radius: 4px;
+}

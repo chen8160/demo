@@ -1,0 +1,45 @@
+#root {
+  text-align: center;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-container {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+/* Mobile styles - for screens smaller than 768px */
+@media screen and (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .app-container .sidemenu {
+    width: 100%; /* Override any fixed width */
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  .app-container .main-content {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .app-container .chat-window {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1000;
+  }
+
+  .chat-input textarea {
+    max-height: 80px;
+  }
+}
